@@ -1,0 +1,41 @@
+{
+  "robotWidth": 0.745,
+  "robotLength": 0.655,
+  "holonomicMode": true,
+  "pathFolders": [
+    "Center Station",
+    "Right Station",
+    "Left Station",
+    "teste da Isabella"
+  ],
+  "autoFolders": [
+    "Center paths",
+    "Right paths",
+    "Left paths"
+  ],
+  "defaultMaxVel": 4.5,
+  "defaultMaxAccel": 4.5,
+  "defaultMaxAngVel": 300.0,
+  "defaultMaxAngAccel": 500.0,
+  "defaultNominalVoltage": 12.0,
+  "robotMass": 55.0,
+  "robotMOI": 4.264,
+  "robotTrackwidth": 0.546,
+  "driveWheelRadius": 0.048,
+  "driveGearing": 6.75,
+  "maxDriveSpeed": 5.0,
+  "driveMotorType": "NEO",
+  "driveCurrentLimit": 40.0,
+  "wheelCOF": 1.2,
+  "flModuleX": 0.26,
+  "flModuleY": 0.305,
+  "frModuleX": 0.26,
+  "frModuleY": -0.305,
+  "blModuleX": -0.26,
+  "blModuleY": 0.305,
+  "brModuleX": -0.26,
+  "brModuleY": -0.305,
+  "bumperOffsetX": 0.0,
+  "bumperOffsetY": 0.0,
+  "robotFeatures": []
+}

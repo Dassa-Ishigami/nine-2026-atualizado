@@ -1,0 +1,54 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 0.42955985915493045,
+        "y": 0.65
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 1.2599119718309868,
+        "y": 0.63375
+      },
+      "isLocked": false,
+      "linkedName": "Return Right Outpost"
+    },
+    {
+      "anchor": {
+        "x": 2.601,
+        "y": 1.592
+      },
+      "prevControl": {
+        "x": 1.7549295774647895,
+        "y": 0.9371478873239436
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Alling Right"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 4.5,
+    "maxAcceleration": 4.5,
+    "maxAngularVelocity": 300.0,
+    "maxAngularAcceleration": 500.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 52.125
+  },
+  "reversed": false,
+  "folder": "Right Station",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "useDefaultConstraints": true
+}

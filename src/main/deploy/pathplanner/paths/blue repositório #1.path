@@ -1,0 +1,54 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 3.08,
+        "y": 5.009
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 1.9465492957746486,
+        "y": 5.056971830985915
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.1481338028169024,
+        "y": 5.9192605633802815
+      },
+      "prevControl": {
+        "x": 2.441566901408452,
+        "y": 5.8553873239436625
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 4.5,
+    "maxAcceleration": 4.5,
+    "maxAngularVelocity": 300.0,
+    "maxAngularAcceleration": 500.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "reversed": false,
+  "folder": "teste da Isabella",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -40.365
+  },
+  "useDefaultConstraints": true
+}
